@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://bkester-dev.github.io/posts/welcome/index.html</loc>
-    <lastmod>2026-12-27T01:57:04.849Z</lastmod>
+    <loc>https://bkester-dev.github.io/posts/my-first-post/index.html</loc>
+    <lastmod>2026-12-27T02:12:50.158Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bkester-dev.github.io/about.html</loc>
+    <lastmod>2026-12-27T02:06:14.389Z</lastmod>
   </url>
   <url>
     <loc>https://bkester-dev.github.io/index.html</loc>
     <lastmod>2026-12-27T01:57:04.843Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bkester-dev.github.io/about.html</loc>
-    <lastmod>2026-12-27T01:57:04.842Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bkester-dev.github.io/posts/post-with-code/index.html</loc>
-    <lastmod>2026-12-27T01:57:04.846Z</lastmod>
   </url>
 </urlset>
