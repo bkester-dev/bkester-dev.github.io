@@ -12,7 +12,7 @@
 <generator>quarto-1.10.19</generator>
 <lastBuildDate>Sat, 26 Dec 2026 05:00:00 GMT</lastBuildDate>
 <item>
-  <title>My First Post</title>
+  <title>What is a register?</title>
   <dc:creator>Brody Kester</dc:creator>
   <link>https://bkester-dev.github.io/posts/my-first-post/</link>
   <description><![CDATA[ 
@@ -21,9 +21,15 @@
 
 
 
-<p>This is placeholder text for my first post, so replace it with something worth reading.</p>
+<section id="time-is-of-the-essence." class="level2">
+<h2 class="anchored" data-anchor-id="time-is-of-the-essence.">Time is of the essence.</h2>
+<p>All computer memory is a bunch of 0 and 1 holders. How far away those 0s and 1s are is key.</p>
+</section>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"></h2>
 
 
+</section>
 
  ]]></description>
   <category>cs</category>

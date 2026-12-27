@@ -2,9 +2,16 @@
   {
     "objectID": "posts/my-first-post/index.html",
     "href": "posts/my-first-post/index.html",
-    "title": "My First Post",
+    "title": "What is a register?",
     "section": "",
-    "text": "This is placeholder text for my first post, so replace it with something worth reading."
+    "text": "All computer memory is a bunch of 0 and 1 holders. How far away those 0s and 1s are is key."
+  },
+  {
+    "objectID": "posts/my-first-post/index.html#time-is-of-the-essence.",
+    "href": "posts/my-first-post/index.html#time-is-of-the-essence.",
+    "title": "What is a register?",
+    "section": "",
+    "text": "All computer memory is a bunch of 0 and 1 holders. How far away those 0s and 1s are is key."
   },
   {
     "objectID": "about.html",
@@ -18,6 +25,6 @@
     "href": "index.html",
     "title": "BIT-BY-B1T",
     "section": "",
-    "text": "My First Post\n\n\n\ncs\n\nds\n\n\n\nA one-line summary that shows up on the home page.\n\n\n\n\n\nDec 26, 2026\n\n\nBrody Kester\n\n\n\n\n\nNo matching items"
+    "text": "What is a register?\n\n\n\ncs\n\nds\n\n\n\nAn introductory overview of the hardware register.\n\n\n\n\n\nDec 26, 2026\n\n\nBrody Kester\n\n\n\n\n\nNo matching items"
   }
 ]
