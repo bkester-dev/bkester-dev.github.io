@@ -1,0 +1,8 @@
+---
+title: "My First Post"
+date: "2026-12-26"
+categories: [cs, ds]
+description: "A one-line summary that shows up on the home page."
+---
+
+This is placeholder text for my first post, so replace it with something worth reading.

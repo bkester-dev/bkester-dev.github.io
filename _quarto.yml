@@ -2,22 +2,17 @@ project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
-  site-url: https://bkester-dev.github.io # you must change this appropriately for RSS feeds to work properly
   title: "BIT-BY-B1T"
+  description: "A personal blog about CS and DS topics."
+  site-url: https://bkester-dev.github.io
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
-      - icon: bluesky
-        href: https://bsky.app/
+        href: https://github.com/bkester-dev
 format:
   html:
     theme:
       - cosmo
       - brand
     css: styles.css
-
-
-
